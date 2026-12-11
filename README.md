@@ -2,8 +2,7 @@
 
 ## Project Summary
 
-PARSEME is an NLP research project by Irina Moise for the automatic identification of multiword expressions (MWEs) across 17 languages. It is based on the author's bachelor's thesis, **Automatic Identification of Multiword Expressions**, and explores the PARSEME 2.0 Subtask 1 datasets and taxonomies.
-
+My bachelor's thesis is based on PARSEME 2.0, a shared task focusing on the automatic identification of multiword expressions (MWEs) across 17 languages. 
 MWEs are word combinations whose meanings cannot easily be derived from their individual parts. They may be continuous or discontinuous, overlap with one another, and belong to verbal, nominal, adjectival/adverbial, or functional categories. The project evaluates MWE identification using both token-level and strict MWE-span metrics.
 
 ## Approaches
